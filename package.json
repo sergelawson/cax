@@ -1,0 +1,12 @@
+{
+  "name": "classaffairex",
+  "version": "1.0.0",
+  "main": "index.js",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
